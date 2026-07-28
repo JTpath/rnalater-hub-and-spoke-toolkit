@@ -49,7 +49,7 @@ Before local use:
 - [06 Communications and training](06_Comms_and_Training/): communications templates, frequently asked questions and training checklist.
 - [07 Monitoring](07_Monitoring/): key performance indicators and an editable monitoring workbook.
 
-The collection contains 23 Word documents and 3 Excel workbooks. All Word documents use English (UK) proofing and identify John Tadross as the document author.
+The collection contains 23 Word documents and 3 Excel workbooks.
 
 ## Disclaimer
 
