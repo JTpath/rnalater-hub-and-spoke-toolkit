@@ -11,7 +11,7 @@ Editable templates and practical guidance for implementing RNAlater as a room-te
 
 **[Download the complete v0.3 toolkit (ZIP)](https://github.com/JTpath/rnalater-hub-and-spoke-toolkit/releases/download/v0.3/RNAlater_hub-and-spoke_toolkit_v0.3.zip)**
 
-The packaged release contains all editable Word documents and Excel workbooks and does not require cloning the repository. See the [v0.3 release page](https://github.com/JTpath/rnalater-hub-and-spoke-toolkit/releases/tag/v0.3) for release notes and the SHA-256 checksum. This repository remains the canonical source.
+The packaged release contains all editable Word documents and Excel workbooks and does not require cloning the repository. See the [v0.3 release page](https://github.com/JTpath/rnalater-hub-and-spoke-toolkit/releases/tag/v0.3) for release notes and the SHA-256 checksum.
 
 ## What this toolkit covers
 
